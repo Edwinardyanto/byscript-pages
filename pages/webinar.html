@@ -1686,7 +1686,7 @@
           <li class="muted-feat">Video pembelajaran terstruktur</li>
           <li class="muted-feat">Grup komunitas eksklusif</li>
         </ul>
-        <a href="webinar-starter.html" class="btn-buy outline" style="margin-top:auto">Pilih Starter →</a>
+        <a href="#" onclick="beliWa('starter');return false;" class="btn-buy outline" style="margin-top:auto">Pilih Starter →</a>
       </div>
 
       <!-- SILVER -->
@@ -1709,7 +1709,7 @@
           <li class="muted-feat">Video pembelajaran terstruktur</li>
           <li class="muted-feat">Grup komunitas eksklusif</li>
         </ul>
-        <a href="webinar-silver.html" class="btn-buy outline" style="margin-top:auto">Pilih Silver →</a>
+        <a href="#" onclick="beliWa('silver');return false;" class="btn-buy outline" style="margin-top:auto">Pilih Silver →</a>
       </div>
 
       <!-- GOLD (FEATURED) -->
@@ -1735,7 +1735,7 @@
           <li><strong>✨ Video pembelajaran terstruktur (selamanya)</strong></li>
           <li><strong>✨ Grup komunitas eksklusif</strong></li>
         </ul>
-        <a href="webinar-gold.html" class="btn-buy primary" style="margin-top:auto">Ambil Gold Sekarang →</a>
+        <a href="#" onclick="beliWa('gold');return false;" class="btn-buy primary" style="margin-top:auto">Ambil Gold Sekarang →</a>
       </div>
 
     </div>
@@ -1756,109 +1756,27 @@
   </div>
 </section>
 
-<!-- OrderOnline: hidden embed forms + shared script, triggered by buttons -->
+<!-- Pembelian via WhatsApp -->
 <div style="display:none">
   <!-- Starter form -->
   <div class="ooef">
-    <form class="orderonline-embed-form"
-      data-username="winbiz"
-      data-product-slug="webinar-algo-trading-using-ai-from-byscriptio-starter"
-      data-product-id="699beb71468502d47a006dee"
-      id="oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-starter-3000"
-      data-origin="orderonline">
-    </form>
+    
   </div>
   <!-- Silver form -->
   <div class="ooef">
-    <form class="orderonline-embed-form"
-      data-username="winbiz"
-      data-product-slug="webinar-algo-trading-using-ai-from-byscriptio-Silver"
-      data-product-id="699c8f9c38c3462972092e99"
-      id="oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-Silver-6276"
-      data-origin="orderonline">
-    </form>
+    
   </div>
   <!-- Gold form -->
   <div class="ooef">
-    <form class="orderonline-embed-form"
-      data-username="winbiz"
-      data-product-slug="webinar-algo-trading-using-ai-from-byscriptio-gold"
-      data-product-id="699c9155dabe4f3ade0bf2e4"
-      id="oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-gold-8891"
-      data-origin="orderonline">
-    </form>
+    
   </div>
 </div>
 
 <script>
-// OrderOnline init
-if (typeof xLogError != 'function') {
-  var xLogError = function(error) {
-    var req = new XMLHttpRequest();
-    var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
-    var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
-    req.open('POST', 'https://api.orderonline.id/log', true);
-    req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
-    req.send(params);
-  };
-}
-
-try {
-  if (typeof xEmbedScript != 'function') {
-    var xEmbedScript = function() {
-      !function(w,d,e,v,id,t,s){if(d.getElementById(id))return;t=d.createElement(e);t.async=!0;t.src=v;t.id=id;s=d.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);}
-      (window,document,'script','https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.2','oo-embed-js');
-    };
-  }
-  if (typeof xEmbedInit != 'function') {
-    var xEmbedInit = function(w,n) {
-      if(w.ooe)return;n=w.ooe=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!w._ooe)w._ooe=n;n.push=n;n.loaded=!0;n.version='8.0.2';n.queue=[];
-    };
-  }
-  xEmbedInit(window);
-  ooe('setup', 'redirect', 'https://winbiz.orderonline.id');
-
-  // Init all three products
-  ooe('init', '63bedb5f983fd6d05d01448a', '699beb71468502d47a006dee', '699beb71468502d47a006def',
-    'oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-starter-3000',
-    {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":true});
-
-  ooe('init', '63bedb5f983fd6d05d01448a', '699c8f9c38c3462972092e99', '699c8f9c38c3462972092e9a',
-    'oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-Silver-6276',
-    {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":true});
-
-  ooe('init', '63bedb5f983fd6d05d01448a', '699c9155dabe4f3ade0bf2e4', '699c9155dabe4f3ade0bf2e5',
-    'oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-gold-8891',
-    {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":true});
-
-  if (!window.jQuery) {
-    !function(w,d,e,v,id,t,s){if(d.getElementById(id))return;t=d.createElement(e);t.async=!0;t.src=v;t.id=id;
-    t.addEventListener('load',xEmbedScript);s=d.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);}
-    (window,document,'script','https://cdn.orderonline.id/js/vendor/jquery.min.js','oo-embed-jquery');
-  } else { xEmbedScript(); }
-
-} catch(e) { xLogError(e); throw e; }
-
-// Trigger checkout per tier
-var ooFormIds = {
-  starter: 'oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-starter-3000',
-  silver:  'oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-Silver-6276',
-  gold:    'oo-embed-form-webinar-algo-trading-using-ai-from-byscriptio-gold-8891'
-};
-
-function ooBuy(tier) {
-  var formId = ooFormIds[tier];
-  if (!formId) return;
-  // Find the submit button injected by OrderOnline inside the form and click it
-  var form = document.getElementById(formId);
-  if (form) {
-    var btn = form.querySelector('button, input[type="submit"], [type="submit"]');
-    if (btn) { btn.click(); return; }
-    // Fallback: submit the form directly
-    form.submit();
-  }
-}
+// Pembelian lewat WhatsApp (OrderOnline dimatikan 18 Des 2026)
+function beliWa(paket){var t='Halo, saya mau beli '+document.title.split(/[—·|]/)[0].trim()+(paket?' paket '+paket:'');window.open('https://wa.me/6281313383848?text='+encodeURIComponent(t),'_blank');}
+function doOrder(plan){beliWa(plan);}
+function ooBuy(tier){beliWa(tier);}
 </script>
 
 <!-- FAQ -->
