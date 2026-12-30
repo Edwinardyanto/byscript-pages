@@ -20,7 +20,8 @@ body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(
 .nav-logo img{width:100%;height:100%;object-fit:cover;display:block;}
 .nav-name{white-space:nowrap;font-family:"League Spartan",sans-serif;font-weight:700;font-size:15px;color:#e8edf2;}
 .nav-sub{font-size:9px;color:#3d4f63;text-transform:uppercase;letter-spacing:.12em;margin-top:-2px;}
-.nav-back{margin-left:16px;text-align:right;font-size:13px;color:#3d4f63;text-decoration:none;display:flex;align-items:center;gap:6px;transition:color .2s;}
+.nav-back{margin-left:16px;white-space:nowrap;font-size:13px;color:#3d4f63;text-decoration:none;display:flex;align-items:center;gap:6px;transition:color .2s;}
+@media(max-width:560px){.nav-back-lg{display:none;}}
 .nav-back:hover{color:#7a8fa8;}
 
 /* LAYOUT */
@@ -83,7 +84,7 @@ body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(
         <div class="nav-sub">Academy</div>
       </div>
     </a>
-    <a href="https://page.byscript.io/academy" class="nav-back">← Kembali ke halaman utama</a>
+    <a href="https://page.byscript.io/academy" class="nav-back">← Kembali<span class="nav-back-lg"> ke halaman utama</span></a>
   </div>
 </nav>
 
